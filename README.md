@@ -1,5 +1,3 @@
-Midterm Project
-
 Employee Record System
 
 This application was built with Python Tkinter that allows user to manage employee records through a GUI
